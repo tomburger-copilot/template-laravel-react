@@ -7,8 +7,10 @@
         "knuckleswtf/scribe": "^5.10",
         "laravel/framework": "^11.0",
         "laravel/sanctum": "^4.3",
+        "laravel/socialite": "^5.23",
         "laravel/tinker": "^2.9",
-        "phpoffice/phpspreadsheet": "^3.10"
+        "phpoffice/phpspreadsheet": "^3.10",
+        "socialiteproviders/microsoft-azure": "^5.2"
     },
     "require-dev": {
         "phpunit/phpunit": "^10.5",

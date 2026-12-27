@@ -115,6 +115,21 @@ an isolated array cache.
 
 Token-based auth is used for API requests.
 
+Optional social sign-in supports Google, Microsoft and Seznam. Configure each
+provider's `*_CLIENT_ID` and `*_CLIENT_SECRET` in `.env`; unconfigured
+providers are hidden. Register the corresponding callback URLs
+`APP_URL/auth/google/callback`, `APP_URL/auth/microsoft/callback`, and
+`APP_URL/auth/seznam/callback` with the providers. Set `APP_URL` to the public
+HTTPS origin and configure email delivery before enabling social sign-in.
+Clear or rebuild Laravel's configuration cache after changing credentials.
+
+Existing accounts are matched by email; new accounts have no password and can
+set one using password reset. Google-verified Gmail and Google Workspace
+addresses can be matched immediately. Other addresses require a one-time email
+confirmation in the browser that started sign-in, before the provider identity
+is linked. Later sign-ins use the linked provider identity. Deactivated users
+cannot sign in. Email confirmation does not record privacy consent.
+
 Authorization header format:
 
 ```
