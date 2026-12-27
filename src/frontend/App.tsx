@@ -5,6 +5,7 @@ import AdminRoute from './components/AdminRoute';
 import PublicRoute from './components/PublicRoute';
 import PublicPageLayout from './components/PublicPageLayout';
 import Login from './pages/Login';
+import SocialCallback from './pages/SocialCallback';
 import Register from './pages/Register';
 import VerifyEmail from './pages/VerifyEmail';
 import ForgotPassword from './pages/ForgotPassword';
@@ -30,6 +31,7 @@ function App() {
         <Routes>
           {/* Public routes */}
           <Route path="/login" element={<PublicRoute><PublicPageLayout><Login /></PublicPageLayout></PublicRoute>} />
+          <Route path="/social-callback" element={<SocialCallback />} />
           <Route path="/register" element={<PublicRoute><PublicPageLayout><Register /></PublicPageLayout></PublicRoute>} />
           <Route path="/verify-email" element={<PublicRoute><PublicPageLayout><VerifyEmail /></PublicPageLayout></PublicRoute>} />
           <Route path="/resend-verification" element={<PublicRoute><PublicPageLayout><ResendVerification /></PublicPageLayout></PublicRoute>} />

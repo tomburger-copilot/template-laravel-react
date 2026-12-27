@@ -9,6 +9,7 @@
     "install-all": "npm install && npm install --prefix frontend"
   },
   "dependencies": {
+    "@fontsource/google-sans": "^6.0.1",
     "axios": "^1.6.2",
     "bootstrap": "^5.3.8",
     "i18next": "^23.7.0",

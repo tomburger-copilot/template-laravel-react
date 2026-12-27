@@ -637,6 +637,12 @@ const cs: typeof en = {
     forgotPassword: 'Zapomněli jste heslo?',
     noAccount: 'Nemáte účet?',
     registerHere: 'Zaregistrujte se zde',
+    socialGoogle: 'Přihlásit přes Google',
+    socialMicrosoft: 'Přihlásit přes Microsoft',
+    socialSeznam: 'Přihlásit přes Seznam',
+    socialConfirm: 'Zkontrolujte svůj e-mail a do 15 minut otevřete potvrzovací odkaz ve stejném prohlížeči.',
+    socialFailed: 'Přihlášení se nezdařilo nebo vypršelo. Zkuste to znovu.',
+    socialCompleting: 'Dokončování přihlášení...',
   },
   register: {
     title: 'Registrace',

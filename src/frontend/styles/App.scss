@@ -3,6 +3,54 @@
   margin: 0 auto;
 }
 
+.social-login-google {
+  --bs-btn-color: #1f1f1f;
+  --bs-btn-bg: #fff;
+  --bs-btn-border-color: #747775;
+  --bs-btn-hover-color: #1f1f1f;
+  --bs-btn-hover-bg: #fff;
+  --bs-btn-hover-border-color: #1f1f1f;
+  --bs-btn-active-color: #1f1f1f;
+  --bs-btn-active-bg: #fff;
+  --bs-btn-active-border-color: #1f1f1f;
+  min-height: 41px;
+  gap: 10px;
+  padding: 9px 12px;
+  font: 500 14px/20px 'Google Sans', sans-serif;
+}
+
+.social-login-microsoft {
+  --bs-btn-color: #5e5e5e;
+  --bs-btn-bg: #fff;
+  --bs-btn-border-color: #8c8c8c;
+  --bs-btn-hover-color: #5e5e5e;
+  --bs-btn-hover-bg: #f2f2f2;
+  --bs-btn-hover-border-color: #5e5e5e;
+  --bs-btn-active-color: #5e5e5e;
+  --bs-btn-active-bg: #f2f2f2;
+  --bs-btn-active-border-color: #5e5e5e;
+  min-height: 41px;
+  gap: 12px;
+  padding: 9px 12px;
+  border-radius: 0;
+  font: 600 15px/20px 'Segoe UI', sans-serif;
+}
+
+.social-login-seznam {
+  --bs-btn-color: #c00;
+  --bs-btn-bg: #fff;
+  --bs-btn-border-color: #c00;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #c00;
+  --bs-btn-hover-border-color: #c00;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #c00;
+  --bs-btn-active-border-color: #c00;
+  gap: 9px;
+  padding: 9px;
+  font-weight: 600;
+}
+
 .page-layout-content {
   min-width: 0;
   min-height: 0;

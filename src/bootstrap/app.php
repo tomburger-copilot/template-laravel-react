@@ -45,6 +45,7 @@ $app->singleton(
 );
 
 $app->register(RouteServiceProvider::class);
+$app->register(\App\Providers\SocialAuthServiceProvider::class);
 
 /*
 |--------------------------------------------------------------------------

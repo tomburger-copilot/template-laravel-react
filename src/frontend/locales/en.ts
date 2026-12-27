@@ -635,6 +635,12 @@ const en = {
     forgotPassword: 'Forgot password?',
     noAccount: "Don't have an account?",
     registerHere: 'Register here',
+    socialGoogle: 'Sign in with Google',
+    socialMicrosoft: 'Sign in with Microsoft',
+    socialSeznam: 'Sign in with Seznam',
+    socialConfirm: 'Check your email and open the confirmation link in this same browser within 15 minutes.',
+    socialFailed: 'Social sign-in failed or expired. Please try again.',
+    socialCompleting: 'Completing sign-in...',
   },
   register: {
     title: 'Register',

@@ -34,6 +34,7 @@ interface AuthContextType {
   loading: boolean;
   error: string | null;
   login: (email: string, password: string) => Promise<void>;
+  completeSocialLogin: () => Promise<void>;
   register: (name: string, email: string, password: string, passwordConfirmation: string, privacyConsent: boolean, consentLanguage: string) => Promise<void>;
   logout: () => Promise<void>;
   verifyEmail: (email: string, token: string) => Promise<void>;
@@ -125,6 +126,19 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       throw new Error(message);
     }
   };
+
+  const completeSocialLogin = useCallback(async () => {
+    const csrfToken = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content');
+    if (!csrfToken) throw new Error('Missing CSRF token');
+    const response = await axios.post('/auth/social/complete', {}, {
+      headers: { 'X-CSRF-TOKEN': csrfToken },
+    });
+    if (!response.data?.token || !response.data?.user) throw new Error('Invalid social sign-in response');
+    localStorage.setItem(AUTH_TOKEN_KEY, response.data.token);
+    setUser(response.data.user);
+    setIsDefaultAdminActive(Boolean(response.data.is_default_admin_active));
+    setIsAuthenticated(true);
+  }, []);
 
   const register = async (name: string, email: string, password: string, passwordConfirmation: string, privacyConsent: boolean, consentLanguage: string) => {
     try {
@@ -286,6 +300,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     loading,
     error,
     login,
+    completeSocialLogin,
     register,
     logout,
     verifyEmail,
